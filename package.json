@@ -1,0 +1,17 @@
+{
+  "name": "class_management_server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "nodemon class_management.js",
+    "start": "node class_management.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
